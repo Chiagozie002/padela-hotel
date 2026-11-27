@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Padela Hotel | Where Comfort Meets Elegance</title>
+  <meta name="description" content="Padela Hotel in Nsukka, Enugu State. Comfortable rooms and suites, book online and pay at the hotel.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Theme is applied here, before first paint, to avoid a flash -->
+  <script src="assets/js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="home">
+
+  <!-- PRELOADER -->
+  <div id="preloader" aria-label="Loading">
+    <div class="preloader-inner">
+      <svg viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="roof" d="M6 21 24 6l18 15" stroke="#39F578" stroke-width="3.5"/>
+        <path class="letter" d="M17 42V24h9.5a6.5 6.5 0 0 1 0 13H17" stroke="#fff" stroke-width="4"/>
+      </svg>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <div id="site-header"></div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-label="Welcome">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="false">
+        <div class="carousel-inner" id="heroInner"></div>
+      </div>
+      <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-6 reveal">
+            <div class="about-photos">
+              <img class="img-main" src="https://picsum.photos/seed/padela-about1/800/1000" alt="Padela Hotel lounge" loading="lazy">
+              <img class="img-sub" src="https://picsum.photos/seed/padela-about2/600/600" alt="A guest room at Padela Hotel" loading="lazy">
+              <div class="about-badge"><i class="fa-solid fa-hand-holding-dollar"></i><span><b>Pay at the hotel</b><small>No card needed to book</small></span></div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <h2 class="section-title" data-setting="about_title"></h2>
+            <p class="mt-3 text-muted" data-setting="about_text"></p>
+            <ul class="highlight-list" id="aboutHighlights"></ul>
+            <a href="#rooms" class="btn-pd">See our rooms</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ROOMS ============ -->
+    <section class="section section-alt" id="rooms">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Choose a room that fits your stay</h2>
+          <p>Prices are per night. Reserve online and pay when you arrive.</p>
+        </div>
+        <div class="room-filters" id="roomFilters" role="group" aria-label="Filter rooms by category"></div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-lg-4" id="roomGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ FACILITIES ============ -->
+    <section class="section" id="facilities">
+      <div class="container">
+        <div class="section-head center reveal">
+          <h2 class="section-title">Everything you need during your stay</h2>
+          <p>The basics, done properly, so you can rest, work or catch up with family.</p>
+        </div>
+        <div class="row g-3 g-lg-4" id="facilityGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">A look around Padela</h2>
+          <p>Tap any photo to view it larger.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ FIND US ============ -->
+    <section class="section" id="find-us">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-stretch">
+          <div class="col-lg-5 reveal">
+            <h2 class="section-title mb-4">Find us in Nsukka</h2>
+            <div class="info-row"><i class="fa-solid fa-location-dot"></i><div><strong>Address</strong><span data-setting="address"></span></div></div>
+            <div class="info-row"><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><a data-setting="phone" data-setting-href="phone|tel:"></a></div></div>
+            <div class="info-row"><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><a data-setting="email" data-setting-href="email|mailto:"></a></div></div>
+            <div class="info-row"><i class="fa-solid fa-clock"></i><div><strong>Reception</strong><span data-setting="hours"></span></div></div>
+            <a class="btn-pd mt-2" data-setting-href="directions_url" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i> Get directions</a>
+          </div>
+          <div class="col-lg-7 reveal">
+            <iframe id="mapFrame" class="map-frame" title="Map showing Nsukka, Enugu State" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="section-head center reveal">
+              <h2 class="section-title">Send us a message</h2>
+              <p>Questions about a room, an event or your booking? We usually reply within a day.</p>
+            </div>
+            <form class="pd-form reveal" id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6"><label class="form-label" for="cName">Full name</label><input class="form-control" id="cName" name="name" required autocomplete="name"><div class="invalid-feedback">Enter your name.</div></div>
+                <div class="col-md-6"><label class="form-label" for="cEmail">Email</label><input class="form-control" id="cEmail" name="email" type="email" required autocomplete="email"><div class="invalid-feedback">Enter a valid email address.</div></div>
+                <div class="col-md-6"><label class="form-label" for="cPhone">Phone (optional)</label><input class="form-control" id="cPhone" name="phone" type="tel" autocomplete="tel"><div class="invalid-feedback">Enter a valid phone number.</div></div>
+                <div class="col-md-6"><label class="form-label" for="cSubject">Subject</label><input class="form-control" id="cSubject" name="subject" required><div class="invalid-feedback">Add a subject.</div></div>
+                <div class="col-12"><label class="form-label" for="cMessage">Message</label><textarea class="form-control" id="cMessage" name="message" rows="5" required></textarea><div class="invalid-feedback">Write your message.</div></div>
+                <div class="col-12 d-flex flex-wrap gap-3 align-items-center justify-content-between">
+                  <span class="small text-muted">Prefer to call? <a data-setting="phone" data-setting-href="phone|tel:"></a></span>
+                  <button class="btn-pd" type="submit"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/toast.js"></script>
+  <script src="assets/js/demo-data.js"></script>
+  <script src="assets/js/api-demo.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+  <script src="assets/js/rooms.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
